@@ -1,0 +1,30 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Dependencies and generated artifacts
+node_modules/
+dist/
+build/
+
+# Local credentials / environment (never commit)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local DSH/plugin runtime artifacts that must never be committed
+*.dsh-hidden
+.apply-stamp
+.tool-registration
+*.log
+state.json
+
+# Local test fixtures
+fixtures/
+test-fixtures/
+_devtools/

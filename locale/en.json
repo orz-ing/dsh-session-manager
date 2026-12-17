@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session Manager",
+    "description": "Manage DSH sessions from the Web UI: archive, search, batch actions, strict import, migration/export, and permanent deletion."
+  }
+}
