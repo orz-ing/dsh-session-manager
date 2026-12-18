@@ -1,4 +1,6 @@
-# DSH 会话管理器
+# DSH 会话管理器 / DSH Session Manager
+
+> 主 README 已提供中英双语完整版：[README.md](README.md)。
 
 一个**纯本地**的 DeepSeek Harness（DSH）小插件，在 Web 界面中增加一个会话管理页。
 
